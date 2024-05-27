@@ -1,7 +1,8 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Contribution][Contribution]
+* [Installation][Installation]
+* [Paper List][Paper List]
 
 [home]: https://github.com/aimclub/Fedot.Industrial/wiki
 [Contribution]: https://github.com/aimclub/Fedot.Industrial/wiki/Contribution
