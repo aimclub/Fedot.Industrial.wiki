@@ -3,7 +3,7 @@
 
 **FEDOT.Industrial framework** provides a set of tools for industrial type of tasks, such as time series forecasting, classification, and regression, as well as anomaly detection. The project is based on the [FEDOT AutoML framework](https://fedot.readthedocs.io/) using its algorithmic kernel in terms of evolutionary optimization and obtaining graph-like pipelines.
 
-The FEDOT.Industrial framework is a versatile tool for the time-series engineer. The software is designed to minimize user involvement in the programming while maximizing the quality of the results obtained for tasks such as: time series classification and forecasting, anomaly detection, and regression tasks.
+It is a versatile tool for the time-series engineer. The software is designed to minimize user involvement in the programming while maximizing the quality of the results obtained for tasks such as: time series classification and forecasting, anomaly detection, and regression tasks.
 
 We developed a unified automated machine learning approach for univariate and multivariate time series that can solve tasks of classification, extrinsic regression, forecasting in a unified way. It is achieved by the implemented kernel-based approach that allows one to design the adaptive feature space (that includes statistical-based, frequency-based, and topology-based representation) for each modeling task.
 
