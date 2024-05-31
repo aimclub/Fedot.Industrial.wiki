@@ -1,6 +1,6 @@
 # Content
 
-[### Main page](https://github.com/aimclub/Fedot.Industrial/wiki)
+### [Main page](https://github.com/aimclub/Fedot.Industrial/wiki)
 ### Examples
 
 [### Contribution](https://github.com/aimclub/Fedot.Industrial/wiki/Contribution)
