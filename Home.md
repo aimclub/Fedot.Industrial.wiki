@@ -14,3 +14,25 @@ The interface of the framework is standard for modern AutoML solutions. It accep
 ## Kernel Learning And Benchmark Documentation
 
 - [Kernel Learning and benchmark.industrial documentation](Fedot-Industrial-KL-Documentation)
+- [Benchmark infrastructure](Benchmark-Infrastructure)
+- [Kernel Learning benchmark runbook](Kernel-Learning-Benchmark-Runbook)
+- [Kernel Learning API and configs](Kernel-Learning-MVP-API)
+- [Benchmark industrial migration](Benchmark-Industrial-Migration)
+- [Kernel Learning system design review](Kernel-Learning-System-Design-Review)
+- [Kernel Learning experiment failure log](Kernel-Learning-Experiment-Failure-Log)
+- [Fedot Industrial development guide](Fedot-Industrial-Development-Guide)
+- [Fedot Industrial functional flow rules](Fedot-Industrial-Functional-Flow-Rules)
+- [Fedot Industrial functional refactor plan](Fedot-Industrial-Functional-Refactor-Plan)
+- [Forecasting prerelease 270426 overview](Forecasting-Prerelease-270426-Overview)
+- [Future multimodal integration plan](Future-Multimodal-Integration-Plan)
+
+
+## Forecasting Refactor Plans
+
+- [Forecasting refactor plan 080426](Forecasting-Refactor-Plan-080426)
+- [Forecasting PR plans 140426-190426](Forecasting-PR-Plans-140426-190426)
+- [Forecasting phase 2 roadmap](Forecasting-Phase-2-Roadmap)
+- [Radical forecasting refactor plan](Radical-Forecasting-Refactor-Plan)
+- [Forecasting module refactor development track](Forecasting-Module-Refactor-Development-Track)
+
+
