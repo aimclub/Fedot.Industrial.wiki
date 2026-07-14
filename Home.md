@@ -10,3 +10,7 @@ We developed a unified automated machine learning approach for univariate and mu
 ![image](https://github.com/aimclub/Fedot.Industrial/assets/44948116/1e7d4bc5-261e-4bb9-9d6c-04e06a81a29e)
 
 The interface of the framework is standard for modern AutoML solutions. It accepts dataset, task type and timeout for optimisation. Raw data series (that can include different properties - e.g. high frequency and pulses) are preprocessed to regular form with unified time step using interpolation. AutoML setup (hyperparameters, search space) is configured according to the modeling task. Then, feature space transformation step is conducted (framework generate sets of the features that can be used for trainig of the models). The full modelling pipeline is optimised using evolutionary algorithm. Finally, the best obtained pipeline (or several pipelines in multi-objective case) is using to generate the prediction.
+
+## Kernel Learning And Benchmark Documentation
+
+- [Kernel Learning and benchmark.industrial documentation](Fedot-Industrial-KL-Documentation)
